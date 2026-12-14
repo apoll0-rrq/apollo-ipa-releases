@@ -1,2 +1,15 @@
-# apollo-ipa-releases
-APOLLO IPA Installer · Официальные обновления для Windows. Для запуска нужен ключ.
+# APOLLO IPA Installer для Windows
+
+[Скачать для Windows](https://github.com/apoll0-rrq/apollo-ipa-releases/releases/latest/download/APOLLO-IPA-Installer.zip) · [Последний релиз и пакет обновления](https://github.com/apoll0-rrq/apollo-ipa-releases/releases/latest)
+
+Распакуйте ZIP целиком и запустите APOLLO IPA INSTALLER.exe. Для первого входа нужен персональный ключ APOLLO. Не публикуйте свой ключ, пароль Apple или код подтверждения.
+
+## Если у вас версия 5.0–5.2
+
+Один раз скачайте файл с расширением **.apollo** из последнего релиза. Откройте «Настройки» → «Выбрать пакет». Укажите файл и дождитесь перезапуска. Для более ранних версий используйте ZIP.
+
+## Начиная с 5.3
+
+При запуске программа проверяет GitHub Releases без входа в GitHub. По умолчанию она устанавливает подписанные обновления, когда нет активных задач. В настройках можно оставить только уведомления или проверить обновления вручную.
+
+APOLLO основан на IPA PILOTDREDD и IPA Downloader. Уведомления об авторстве и лицензии включены в дистрибутив.
