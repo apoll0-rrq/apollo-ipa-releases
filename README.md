@@ -1,8 +1,10 @@
 # APOLLO IPA Installer для Windows
 
-[Скачать для Windows](https://github.com/apoll0-rrq/apollo-ipa-releases/releases/latest/download/APOLLO-IPA-Installer.zip) · [Последний релиз и пакет обновления](https://github.com/apoll0-rrq/apollo-ipa-releases/releases/latest)
+[Скачать мастер установки 7.4.0 для Windows](https://github.com/apoll0-rrq/apollo-ipa-releases/releases/download/v7.4.0/APOLLO-Installer-7.4.0-Setup.exe) · [Последний релиз и пакет обновления](https://github.com/apoll0-rrq/apollo-ipa-releases/releases/latest)
 
-Распакуйте ZIP целиком и запустите APOLLO IPA INSTALLER.exe. Для первого входа нужен персональный ключ APOLLO. Не публикуйте свой ключ, пароль Apple или код подтверждения.
+Запустите мастер Setup, выберите папку и дождитесь установки. Необходимые компоненты загружаются и проверяются автоматически; для этого нужен интернет. Ярлыки появятся на рабочем столе и в меню «Пуск». В релизе 7.4.0 также доступен офлайн-вариант для заранее подготовленного архива компонентов.
+
+[Портативная ZIP-версия](https://github.com/apoll0-rrq/apollo-ipa-releases/releases/latest/download/APOLLO-IPA-Installer.zip) остаётся доступной: распакуйте её целиком и запустите APOLLO IPA INSTALLER.exe. Для первого входа нужен персональный ключ APOLLO. Не публикуйте свой ключ, пароль Apple или код подтверждения.
 
 ## Если у вас версия 5.0–5.2
 
